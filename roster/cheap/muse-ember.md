@@ -4,44 +4,42 @@ title: Muse Ember
 kind: provider
 category: cheap
 jobs:
-- cheap
-- coding
-- vision
-- reasoning
-- long-context
+  - cheap
+  - coding
+  - vision
+  - reasoning
+  - long-context
 tags:
-- llm
-- vision
-- closed
-- api
-- cheap
-- coding
-- agentic
-- reasoning
+  - llm
+  - vision
+  - closed
+  - api
+  - cheap
+  - coding
+  - agentic
+  - reasoning
 status: watch
 lab: meta
 preferred_host: openrouter
 hosts:
-- id: openrouter
-  runtime: openrouter
-  runtime_model_id: meta/muse-ember
-  price_in: 0.1
-  price_out: 0.5
-  price_note: OpenRouter Meta and Google Vertex list $0.10/$0.50 per M; cache read
-    $0.004; Meta list above 200K input tokens is $0.30/$1.50 per M
-  capacity: hobby
-  limits_note: 1,048,576 context; OpenRouter routes Meta and Google Vertex; Standard
-    mode only on Meta Model API
-  links:
-    openrouter: https://openrouter.ai/meta/muse-ember
-aa_intelligence: 36
+  - id: openrouter
+    runtime: openrouter
+    runtime_model_id: meta/muse-ember
+    price_in: 0.5
+    price_out: 23.0
+    price_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    capacity: hobby
+    limits_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    links:
+      openrouter: https://openrouter.ai/meta/muse-ember
+aa_intelligence: unknown
 arena_elo: unknown
 context_window: 1048576
 links:
   models_dev: https://models.dev/
   artificial_analysis: https://artificialanalysis.ai/models/muse-ember
 source: youtube:woWo80dPkVk
-refreshed: '2026-11-17'
+refreshed: "2027-01-01"
 ---
 
 # Muse Ember

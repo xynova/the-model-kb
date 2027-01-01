@@ -4,40 +4,39 @@ title: Claude Haiku 5.5
 kind: provider
 category: cheap
 jobs:
-- cheap
-- coding
-- chat
+  - cheap
+  - coding
+  - chat
 tags:
-- llm
-- closed
-- api
-- cheap
-- coding
+  - llm
+  - closed
+  - api
+  - cheap
+  - coding
 status: watch
 lab: anthropic
 preferred_host: openrouter
 hosts:
-- id: openrouter
-  runtime: openrouter
-  runtime_model_id: anthropic/claude-haiku-5.5
-  price_in: 0.1
-  price_out: 0.5
-  price_note: OpenRouter headline; Anthropic and Vertex rows $0.10/$0.50 per M; cache
-    read $0.01
-  capacity: hobby
-  limits_note: OpenRouter proxies Anthropic; not a sovereign host
-  links:
-    openrouter: https://openrouter.ai/anthropic/claude-haiku-5.5
-aa_intelligence: 36.5
+  - id: openrouter
+    runtime: openrouter
+    runtime_model_id: anthropic/claude-haiku-5.5
+    price_in: 0.55
+    price_out: 23.0
+    price_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    capacity: hobby
+    limits_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    links:
+      openrouter: https://openrouter.ai/anthropic/claude-haiku-5.5
+aa_intelligence: 34
 arena_elo: unknown
 context_window: unknown
 links:
   models_dev: https://models.dev/
   artificial_analysis: https://artificialanalysis.ai/models/claude-haiku-5-5
 source: polypus catalog diff 2026-11-04
-refreshed: '2026-11-05'
+refreshed: "2027-01-01"
 aliases:
-- /roster/budget/claude-haiku-5.5/
+  - /roster/budget/claude-haiku-5.5/
 ---
 
 

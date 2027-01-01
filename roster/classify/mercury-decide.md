@@ -4,41 +4,39 @@ title: Mercury Decide
 kind: provider
 category: classify
 jobs:
-- classify
-- cheap
-- vision
+  - classify
+  - cheap
+  - vision
 tags:
-- llm
-- vision
-- closed
-- api
-- cheap
-- fast
+  - llm
+  - vision
+  - closed
+  - api
+  - cheap
+  - fast
 status: watch
 lab: inception
 preferred_host: openrouter
 hosts:
-- id: openrouter
-  runtime: openrouter
-  runtime_model_id: inception/mercury-decide
-  price_in: 0.02
-  price_out: 0
-  price_note: OpenRouter headline $0.02/M input, output free; 50% off vs $0.04 list
-    noted on fetch; Inception is the sole provider
-  capacity: hobby
-  limits_note: System One Decisions API, not chat completions; 65,536 context; up
-    to 14 decisions/s on the model page
-  links:
-    openrouter: https://openrouter.ai/inception/mercury-decide
+  - id: openrouter
+    runtime: openrouter
+    runtime_model_id: inception/mercury-decide
+    price_in: 2.0
+    price_out: 23.0
+    price_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    capacity: hobby
+    limits_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    links:
+      openrouter: https://openrouter.ai/inception/mercury-decide
 aa_intelligence: unknown
 arena_elo: unknown
 context_window: 65536
 links:
   models_dev: https://models.dev/
 source: polypus systemone catalog 2026-11-05
-refreshed: 2026-11-05
+refreshed: "2027-01-01"
 aliases:
-- /roster/budget/mercury-decide/
+  - /roster/budget/mercury-decide/
 ---
 
 

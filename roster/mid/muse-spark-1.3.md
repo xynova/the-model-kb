@@ -4,41 +4,41 @@ title: Muse Spark 1.3
 kind: provider
 category: mid
 jobs:
-- vision
-- reasoning
-- coding
-- long-context
+  - vision
+  - reasoning
+  - coding
+  - long-context
 tags:
-- llm
-- vision
-- closed
-- api
-- agentic
-- reasoning
+  - llm
+  - vision
+  - closed
+  - api
+  - agentic
+  - reasoning
 status: watch
 lab: meta
 preferred_host: openrouter
 hosts:
-- id: openrouter
-  runtime: openrouter
-  runtime_model_id: meta/muse-spark-1.3
-  price_in: 1.25
-  price_out: 4.25
-  price_note: OpenRouter Meta list $1.25/$4.25 per M; cache read $0.15
-  capacity: hobby
-  limits_note: 1,048,576 context; Meta is the sole OpenRouter provider on fetch
-  links:
-    openrouter: https://openrouter.ai/meta/muse-spark-1.3
-aa_intelligence: 36.6
+  - id: openrouter
+    runtime: openrouter
+    runtime_model_id: meta/muse-spark-1.3
+    price_in: 4.25
+    price_out: 23.0
+    price_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    capacity: hobby
+    limits_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    links:
+      openrouter: https://openrouter.ai/meta/muse-spark-1.3
+aa_intelligence: unknown
 arena_elo: unknown
 context_window: 1048576
 links:
   models_dev: https://models.dev/
   artificial_analysis: https://artificialanalysis.ai/models/muse-spark-1-3
 source: polypus catalog diff 2026-11-04
-refreshed: '2026-11-05'
+refreshed: "2027-01-01"
 aliases:
-- /roster/multimodal/muse-spark-1.3/
+  - /roster/multimodal/muse-spark-1.3/
 ---
 
 

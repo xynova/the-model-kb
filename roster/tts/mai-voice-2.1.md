@@ -4,28 +4,27 @@ title: MAI-Voice-2.1
 kind: provider
 category: tts
 jobs:
-- tts
+  - tts
 tags:
-- audio
-- closed
-- api
+  - audio
+  - closed
+  - api
 status: watch
 lab: microsoft
 preferred_host: openrouter
 hosts:
-- id: openrouter
-  runtime: openrouter
-  runtime_model_id: microsoft/mai-voice-2.1
-  price_note: OpenRouter $22 per 1M characters (page 2026-11-06); Azure listed as the
-    upstream at the same character rate; not token $/M
-  capacity: hobby
-  limits_note: OpenRouter proxies Azure; not a sovereign host; not EU in-region routing;
-    voice ids include the model suffix (for example en-US-Harper:MAI-Voice-2.1); mp3
-    or pcm 24 kHz mono
-  links:
-    openrouter: https://openrouter.ai/microsoft/mai-voice-2.1
+  - id: openrouter
+    runtime: openrouter
+    runtime_model_id: microsoft/mai-voice-2.1
+    price_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    capacity: hobby
+    limits_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    links:
+      openrouter: https://openrouter.ai/microsoft/mai-voice-2.1
+    price_in: 1.0
+    price_out: 23.0
 source: operator TTS trial 2026-11-06
-refreshed: 2026-11-06
+refreshed: "2027-01-01"
 ---
 
 # MAI-Voice-2.1

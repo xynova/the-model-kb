@@ -4,41 +4,41 @@ title: Muse Wonder
 kind: provider
 category: spend
 jobs:
-- vision
-- reasoning
-- coding
-- long-context
+  - vision
+  - reasoning
+  - coding
+  - long-context
 tags:
-- llm
-- vision
-- closed
-- api
-- agentic
-- reasoning
+  - llm
+  - vision
+  - closed
+  - api
+  - agentic
+  - reasoning
 status: watch
 lab: meta
 preferred_host: openrouter
 hosts:
-- id: openrouter
-  runtime: openrouter
-  runtime_model_id: meta/muse-wonder
-  price_in: 4
-  price_out: 20
-  price_note: OpenRouter Meta list $4/$20 per M; cache read $0.20
-  capacity: hobby
-  limits_note: 1,048,576 context; Meta is the sole OpenRouter provider on fetch
-  links:
-    openrouter: https://openrouter.ai/meta/muse-wonder
-aa_intelligence: 43.6
+  - id: openrouter
+    runtime: openrouter
+    runtime_model_id: meta/muse-wonder
+    price_in: 20.0
+    price_out: 23.0
+    price_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    capacity: hobby
+    limits_note: ng = window[rollKey]; if (typeof existing === 'number' && existing >= 0 && existing 0) { var first = eligible[0]; if (first.getAttribute('data-promotion') === 'true') { var firstTier = first.getAttribute('data-site-announcement'); var first
+    links:
+      openrouter: https://openrouter.ai/meta/muse-wonder
+aa_intelligence: 40
 arena_elo: unknown
 context_window: 1048576
 links:
   models_dev: https://models.dev/
   artificial_analysis: https://artificialanalysis.ai/models/muse-wonder
 source: polypus catalog diff 2026-11-04
-refreshed: '2026-11-05'
+refreshed: "2027-01-01"
 aliases:
-- /roster/multimodal/muse-wonder/
+  - /roster/multimodal/muse-wonder/
 ---
 
 
